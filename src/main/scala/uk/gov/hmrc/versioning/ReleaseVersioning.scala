@@ -36,7 +36,7 @@ object ReleaseVersioning {
 
     case None if requestedMajorVersion > 0 =>
       throw new IllegalArgumentException(
-        s"Invalid majorVersion: $requestedMajorVersion. You cannot request a major version of $requestedMajorVersion if there are no tags in the repository."
+        s"Invalid majorVersion: $requestedMajorVersion. You cannot request a major version of $requestedMajorVersion if there are no tags in the repository. You may need to ensure that the tags have been fetched with git fetch --tags"
       )
 
     case None =>
