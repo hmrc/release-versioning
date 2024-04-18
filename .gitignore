@@ -25,4 +25,6 @@ yarn-error.log
 .metals/
 .vscode/
 metals.sbt
+.bsp/sbt.json
+
 
