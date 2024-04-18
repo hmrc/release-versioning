@@ -2,7 +2,7 @@ import uk.gov.hmrc.DefaultBuildSettings._
 
 lazy val releaseVersioning = Project("release-versioning", file("."))
   .settings(
-    scalaVersion        := "2.12.18",
+    scalaVersion        := "2.13.12",
     majorVersion        := 0,
     isPublicArtefact    := true,
     libraryDependencies ++= compileDependencies ++ testDependencies,
