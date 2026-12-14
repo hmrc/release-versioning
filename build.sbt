@@ -2,7 +2,7 @@ import uk.gov.hmrc.DefaultBuildSettings._
 
 lazy val releaseVersioning = Project("release-versioning", file("."))
   .settings(
-    scalaVersion        := "2.12.18",
+    scalaVersion        := "2.12.21",
     majorVersion        := 0,
     isPublicArtefact    := true,
     libraryDependencies ++= compileDependencies ++ testDependencies,
@@ -10,11 +10,11 @@ lazy val releaseVersioning = Project("release-versioning", file("."))
   )
 
 val compileDependencies = Seq(
-  "com.github.scopt" %% "scopt"     % "3.7.1"
+  "com.github.scopt" %% "scopt"     % "4.2.0"
 )
 
 val testDependencies = Seq(
-  "org.scalatest"         %% "scalatest"    % "3.2.17"  % Test,
+  "org.scalatest"         %% "scalatest"    % "3.2.20"  % Test,
   "com.vladsch.flexmark"  %  "flexmark-all" % "0.64.8"  % Test
 )
 

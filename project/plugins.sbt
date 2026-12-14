@@ -2,4 +2,4 @@ resolvers += MavenRepository("HMRC-open-artefacts-maven2", "https://open.artefac
 resolvers += Resolver.url("HMRC-open-artefacts-ivy2", url("https://open.artefacts.tax.service.gov.uk/ivy2"))(Resolver.ivyStylePatterns)
 
 addSbtPlugin("uk.gov.hmrc"  % "sbt-auto-build" % "3.21.0")
-addSbtPlugin("com.eed3si9n" % "sbt-assembly"   % "2.1.5")
+addSbtPlugin("com.eed3si9n" % "sbt-assembly"   % "2.5.0")
